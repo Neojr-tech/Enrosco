@@ -1,0 +1,6 @@
+{
+  "name": "Enrosco - Companheiros Virtuais",
+  "description": "Aplicativo Enrosco: companheiros virtuais, conversas envolventes, relacionamentos dinâmicos e conexão emocional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

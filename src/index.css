@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* IDENTIDADE VISUAL GLOBAL ENROSCO - ATMOSFERA AZUL PROFUNDO, ROXO, MAGENTA E CIANO */
+
+:root {
+  color-scheme: dark;
+}
+
+/* 5. BARRAS DE ROLAGEM GLOBAIS DISCRETAS E MODERNAS (Sem barras brancas/cinzas) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(129, 140, 248, 0.28) rgba(9, 13, 26, 0.75);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(7, 10, 23, 0.85);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(147, 51, 234, 0.35), rgba(99, 102, 241, 0.4));
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(225, 29, 72, 0.55), rgba(147, 51, 234, 0.55));
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Seleção de texto romântica e elegante */
+::selection {
+  background: rgba(225, 29, 72, 0.35);
+  color: #ffffff;
+}
+
+/* Suavidade de renderização de fontes e transições */
+body {
+  background-color: #070a17;
+  color: #f1f5f9;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
